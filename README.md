@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/flux-image-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install Flux Image Pro 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-F472B6?style=for-the-badge&logo=apple&logoColor=white" alt="Install Flux Image Pro 2027">
   </a>
 </p>
 
